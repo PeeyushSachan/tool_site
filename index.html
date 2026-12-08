@@ -4,31 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8fc">
-  <meta name="description" content="Resize your Indian government exam photo or signature to a precise KB limit. Free, private, and processed securely in your browser—no uploads required.">
-  <title>Exam Photo &amp; Signature Resizer — PixelPrep</title>
+  <meta name="description" content="Simple, private browser tools for exam photos, signatures, and PDFs. Resize images, convert images to PDF, merge documents, or extract pages—all free and local.">
+  <title>PixelPrep — Simple Tools for Your Next Big Step</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="#home" aria-label="PixelPrep home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/><path d="m5 16 4.5-4 3 2.5 2.5-2 4 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </span>
-        <span>pixelprep<span class="brand-period">.</span></span>
-      </a>
-      <nav class="header-nav" aria-label="Main navigation">
-        <a href="#tools">Tools</a>
-        <a href="#how-to">How to use</a>
-        <span class="privacy-pill"><span class="privacy-dot"></span>Private by design</span>
-      </nav>
-    </div>
-  </header>
-
+  <div data-site-header></div>
   <main id="home">
     <section class="hero shell">
       <div class="hero-copy">
@@ -53,98 +38,27 @@
     <section class="shell tools-section" id="tools">
       <div class="section-heading">
         <div><p class="section-kicker">YOUR TOOLBOX</p><h2>What can we help with?</h2></div>
-        <span class="tool-count">01 <span>/ 04 tools</span></span>
+        <span class="tool-count">04 <span>/ 04 tools</span></span>
       </div>
       <div class="tool-grid">
-        <a class="tool-card tool-card-active" href="#resizer">
+        <a class="tool-card tool-card-active" href="./tools/photo-resizer.html">
           <span class="tool-icon icon-lilac"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.7"/><path d="m5 17 4.5-4 3 2.5 2.5-2 4 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <span class="tool-card-copy"><strong>Exam photo &amp; signature</strong><small>Resize images to the right KB</small></span>
           <span class="tool-arrow" aria-hidden="true">↗</span>
           <span class="tool-tag">READY TO USE</span>
         </a>
-        <div class="tool-card tool-card-soon"><span class="tool-icon icon-peach"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5v5h5M8.5 13h7M8.5 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="tool-card-copy"><strong>PDF toolkit</strong><small>Make document busywork easier</small></span><span class="coming-soon">COMING SOON</span></div>
-        <div class="tool-card tool-card-soon"><span class="tool-icon icon-mint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16M8 4v5M16 9.5v5M10 15v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="tool-card-copy"><strong>Image tools</strong><small>Quick edits, right in your browser</small></span><span class="coming-soon">COMING SOON</span></div>
-        <div class="tool-card tool-card-soon"><span class="tool-icon icon-yellow"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5h16v13H4zM8 9h8M8 12h8M8 15h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m17 16 1.5 1.5L21 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tool-card-copy"><strong>Everyday helpers</strong><small>Little answers, fewer tabs</small></span><span class="coming-soon">COMING SOON</span></div>
-      </div>
-    </section>
-
-    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
-
-    <section class="shell workspace-section" id="resizer">
-      <div class="workspace-heading">
-        <div><div class="live-label"><span></span> FREE ONLINE TOOL</div><h2>Exam photo &amp; signature resizer</h2><p>Get your image application-ready in a few clicks.</p></div>
-        <div class="client-only"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg> Images stay on your device</div>
-      </div>
-
-      <div class="workspace-card">
-        <div class="workspace-main">
-          <div class="controls-column">
-            <div class="step-heading"><span class="step-number">01</span><div><h3>Choose an image</h3><p>Photo or signature, JPG or PNG</p></div></div>
-            <input id="file-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
-            <div class="drop-zone" id="drop-zone" role="button" tabindex="0" aria-label="Choose an image or drag and drop it here">
-              <div class="upload-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-              <strong>Drop your image here</strong><span>or <button type="button" id="browse-button" class="text-action">browse files</button></span>
-              <small>JPG, PNG or WebP · up to 20 MB</small>
-            </div>
-            <div class="selected-file" id="selected-file" hidden><span class="file-mini-icon">▧</span><span class="file-name" id="file-name"></span><span class="file-size" id="file-size"></span><button type="button" class="remove-file" id="remove-file" aria-label="Remove image">×</button></div>
-
-            <div class="step-heading target-heading"><span class="step-number">02</span><div><h3>Set your file size</h3><p>Choose the maximum size allowed</p></div></div>
-            <div class="preset-grid" role="group" aria-label="Target size presets">
-              <button type="button" class="preset-button" data-kb="20"><strong>20 KB</strong><small>For signatures</small></button>
-              <button type="button" class="preset-button selected" data-kb="30"><strong>30 KB</strong><small>Common limit</small></button>
-              <button type="button" class="preset-button" data-kb="50"><strong>50 KB</strong><small>For photos</small></button>
-            </div>
-            <label class="custom-target" for="custom-kb"><span>Or enter a custom limit</span><div class="custom-input-wrap"><input id="custom-kb" type="number" min="1" max="2048" step="1" placeholder="e.g. 40" inputmode="numeric"><span>KB</span></div></label>
-            <p class="target-hint" id="target-hint">Your image will be compressed to 30 KB or less.</p>
-            <button type="button" class="download-button" id="download-button" disabled><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3.5v9m0 0 3.5-3.5M10 12.5 6.5 9M4 13.5v2A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="download-label">Download your image</span><span class="button-arrow">→</span></button>
-            <p class="process-status" id="process-status" role="status" aria-live="polite">Add an image to get started.</p>
-          </div>
-
-          <div class="preview-column">
-            <div class="preview-topline"><div><span class="step-number">03</span><strong>Your preview</strong></div><span class="preview-badge" id="preview-badge">WAITING FOR IMAGE</span></div>
-            <div class="preview-panes">
-              <div class="preview-pane">
-                <div class="pane-label"><span>ORIGINAL</span><span id="original-meta">—</span></div>
-                <div class="image-stage" id="original-stage"><div class="empty-preview"><span class="empty-photo-icon">▧</span><span>Your image<br>will appear here</span></div><img id="original-preview" alt="Original image preview" hidden></div>
-              </div>
-              <div class="preview-connector" aria-hidden="true">→</div>
-              <div class="preview-pane result-pane">
-                <div class="pane-label"><span>READY TO USE</span><span id="result-meta">—</span></div>
-                <div class="image-stage result-stage" id="result-stage"><div class="empty-preview"><span class="empty-photo-icon">✦</span><span>Your resized<br>image will appear here</span></div><img id="result-preview" alt="Resized image preview" hidden><div class="processing-overlay" id="processing-overlay" hidden><span class="spinner"></span><span>Getting it ready…</span></div></div>
-              </div>
-            </div>
-            <div class="preview-footnote"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v4m0-6h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>We export as a widely accepted JPEG. Always double-check the exact requirements on your exam application.</span></div>
-          </div>
-        </div>
-        <div class="workspace-bottom"><span><i></i>100% in-browser processing</span><span>No files are uploaded or stored</span><span>Free, with no watermark</span></div>
-      </div>
-    </section>
-
-    <section class="shell how-section" id="how-to">
-      <div class="how-intro"><p class="section-kicker">EASY AS 1, 2, 3</p><h2>How to resize your exam photo</h2><p>Make a smaller image for your Indian government exam form without installing an app.</p></div>
-      <div class="how-steps">
-        <article class="how-step"><span class="how-step-number">01</span><div><h3>Upload your photo or signature</h3><p>Choose an image from your device, or drag and drop it into the upload area. Your image never leaves your browser.</p></div></article>
-        <article class="how-step"><span class="how-step-number">02</span><div><h3>Pick the required KB limit</h3><p>Select a 20 KB, 30 KB, or 50 KB preset, or enter a custom file size that matches your exam form's instructions.</p></div></article>
-        <article class="how-step"><span class="how-step-number">03</span><div><h3>Preview and download</h3><p>Check the optimized JPEG preview and file size. When it looks right, download it and attach it to your application.</p></div></article>
-      </div>
-      <div class="help-note"><span>✦</span><p><strong>A quick heads-up</strong> — Exam authorities may specify image dimensions, aspect ratios, or file formats as well as a KB limit. This tool reduces file size and keeps the original proportions; please check your official application instructions before submitting.</p></div>
-    </section>
-
-    <div class="shell ad-shell ad-shell-lower" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
-
-    <section class="shell faq-section" id="faq">
-      <div class="faq-heading"><p class="section-kicker">GOOD TO KNOW</p><h2>Frequently asked questions</h2><p>Quick answers before you get back to your application.</p></div>
-      <div class="faq-list">
-        <details><summary>How do I resize a photo to 20 KB for a government exam?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Upload your photo, choose the 20 KB preset, and wait for the preview. The tool adjusts JPEG quality and, when needed, image dimensions to get under the selected file-size limit. Download the result when it is ready.</p></details>
-        <details><summary>Will this work for both photos and signatures?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. You can use it for portrait photos, scanned signatures, or other supported images. Choose the file-size target required by your exam form; the tool keeps the image's original aspect ratio.</p></details>
-        <details><summary>Are my photo and signature uploaded to a server?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Image processing happens locally in your browser using the HTML Canvas API. Your files are not sent to or stored on a server.</p></details>
-        <details><summary>Does the tool guarantee that my image will be accepted?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Requirements vary between exam authorities and may include dimensions, aspect ratio, background, or format. This tool helps with file size; always confirm the official instructions before submitting.</p></details>
-        <details><summary>What if my image cannot be reduced to the chosen size?<span class="faq-plus" aria-hidden="true">+</span></summary><p>The tool makes a best effort by adjusting quality and dimensions. If the image cannot reach the requested size, try a higher limit or a smaller source image. Check that the selected limit matches your application requirements.</p></details>
+        <a class="tool-card tool-card-active" href="./tools/pdf-toolkit.html">
+          <span class="tool-icon icon-peach"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5v5h5M8.5 13h7M8.5 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="tool-card-copy"><strong>PDF toolkit</strong><small>Make document busywork easier</small></span>
+          <span class="tool-arrow" aria-hidden="true">↗</span>
+          <span class="tool-tag">READY TO USE</span>
+        </a>
+        <a class="tool-card tool-card-active" href="./tools/image-tools.html"><span class="tool-icon icon-mint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16M8 4v5M16 9.5v5M10 15v5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="tool-card-copy"><strong>Image tools</strong><small>Quick edits, right in your browser</small></span><span class="tool-arrow" aria-hidden="true">↗</span><span class="tool-tag">READY TO USE</span></a>
+        <a class="tool-card tool-card-active" href="./tools/everyday-helpers.html"><span class="tool-icon icon-yellow"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5h16v13H4zM8 9h8M8 12h8M8 15h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m17 16 1.5 1.5L21 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tool-card-copy"><strong>Everyday helpers</strong><small>Little answers, fewer tabs</small></span><span class="tool-arrow" aria-hidden="true">↗</span><span class="tool-tag">READY TO USE</span></a>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/><path d="m5 16 4.5-4 3 2.5 2.5-2 4 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>pixelprep<span class="brand-period">.</span></span></a><span>Little tools for your next big step.</span><span>© 2026 PixelPrep</span></div></footer>
-  <script src="js/app.js"></script>
+  <div data-site-footer></div>
+  <script src="./js/common.js"></script>
 </body>
 </html>

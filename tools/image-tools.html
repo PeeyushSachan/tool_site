@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Compress images, convert JPG, PNG, and WebP files, or rotate, flip, and resize images online for free. Everything is processed privately in your browser.">
+  <title>Free Online Image Tools — Compress, Convert &amp; Resize | PixelPrep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="shell workspace-section image-tools-section tool-page-section" id="image-tools" aria-labelledby="image-tools-title">
+      <div class="workspace-heading">
+        <div><div class="live-label"><span></span> FREE ONLINE IMAGE TOOLS</div><h1 class="workspace-title" id="image-tools-title">Quick image edits, right in your browser</h1><p>Compress, convert, rotate, flip, or resize your image in a few clicks.</p></div>
+        <div class="image-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>100% Private: Processed locally in your browser</div>
+      </div>
+
+      <div class="workspace-card image-workspace-card">
+        <div class="image-upload-area">
+          <div class="step-heading"><span class="step-number">01</span><div><h2>Choose an image</h2><p>JPG, PNG, WebP, GIF, or BMP · up to 30 MB</p></div></div>
+          <input id="image-tools-file" type="file" accept="image/*" hidden>
+          <div class="image-tools-drop" id="image-tools-drop" role="button" tabindex="0" aria-label="Choose an image or drag and drop it here">
+            <span class="pdf-upload-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <strong>Drop your image here</strong><span>or <button type="button" class="text-action" id="image-tools-browse">browse files</button></span><small>Your image never leaves this device</small>
+          </div>
+          <div class="image-selected-file" id="image-selected-file" hidden><span class="tool-icon icon-mint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="3" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="9.5" r="1.8" stroke="currentColor" stroke-width="1.7"/><path d="m5 17 4.5-4 3 2.5 2.5-2 4 3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="image-file-name" id="image-file-name"></span><span class="image-file-size" id="image-file-size"></span><button type="button" class="remove-file" id="image-remove-file" aria-label="Remove image">×</button></div>
+          <p class="image-upload-status" id="image-upload-status" role="status" aria-live="polite">Add an image to unlock the editing tools.</p>
+        </div>
+
+        <div class="image-tabs" role="tablist" aria-label="Image editing tools">
+          <button type="button" class="image-tab active" id="image-tab-compress" role="tab" aria-selected="true" aria-controls="image-panel-compress" data-image-tab="compress"><span>◉</span> Compress Image</button>
+          <button type="button" class="image-tab" id="image-tab-convert" role="tab" aria-selected="false" aria-controls="image-panel-convert" data-image-tab="convert" tabindex="-1"><span>⇄</span> Format Converter</button>
+          <button type="button" class="image-tab" id="image-tab-edit" role="tab" aria-selected="false" aria-controls="image-panel-edit" data-image-tab="edit" tabindex="-1"><span>↻</span> Rotate, Flip &amp; Resize</button>
+        </div>
+
+        <section class="image-panel" id="image-panel-compress" role="tabpanel" aria-labelledby="image-tab-compress" data-image-panel="compress">
+          <div class="image-panel-heading"><div><h2>Compress Image</h2><p>Adjust quality and compare the file size before downloading.</p></div><span class="image-output-chip" id="compress-format-chip">WEBP OUTPUT</span></div>
+          <div class="compress-controls">
+            <label class="quality-label" for="compress-quality"><span>Image quality</span><strong id="quality-value">80%</strong></label>
+            <input id="compress-quality" class="quality-slider" type="range" min="10" max="100" value="80" step="1" aria-label="Compression quality" disabled>
+            <div class="quality-scale"><span>Smaller file</span><span>Sharper image</span></div>
+          </div>
+          <div class="size-comparison" aria-live="polite">
+            <div><span>Original file</span><strong id="compress-original-size">—</strong></div>
+            <span class="size-arrow" aria-hidden="true">→</span>
+            <div><span>Compressed file</span><strong id="compress-result-size">—</strong></div>
+            <span class="size-saved" id="compress-saved">—</span>
+          </div>
+          <div class="image-preview-grid">
+            <div class="image-preview-card"><div class="image-preview-label"><span>ORIGINAL</span><span id="compress-original-dimensions">—</span></div><div class="image-preview-frame"><div class="image-preview-empty">Original image preview</div><img id="compress-original-preview" alt="Original image preview" hidden></div></div>
+            <div class="image-preview-card"><div class="image-preview-label"><span>COMPRESSED PREVIEW</span><span id="compress-result-dimensions">—</span></div><div class="image-preview-frame"><div class="image-preview-empty">Your preview will appear here</div><img id="compress-result-preview" alt="Compressed image preview" hidden><div class="image-loading" id="compress-loading" hidden><span class="spinner"></span>Updating preview…</div></div></div>
+          </div>
+          <div class="image-action-line"><p class="image-action-status" id="compress-status" role="status" aria-live="polite">Upload an image to get started.</p><button type="button" class="download-button image-download-button" id="compress-download" disabled><span>Download compressed image</span><span class="button-arrow">→</span></button></div>
+        </section>
+
+        <section class="image-panel" id="image-panel-convert" role="tabpanel" aria-labelledby="image-tab-convert" data-image-panel="convert" hidden>
+          <div class="image-panel-heading"><div><h2>Format Converter</h2><p>Convert your image to JPG, PNG, or WebP.</p></div><span class="image-output-chip">CANVAS EXPORT</span></div>
+          <div class="convert-controls"><label for="convert-format">Convert to</label><select id="convert-format" class="image-select" disabled><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select><p class="convert-note" id="convert-note">Transparent areas are preserved in PNG and WebP. JPG exports use a solid white background.</p></div>
+          <div class="image-preview-grid single-preview-grid"><div class="image-preview-card"><div class="image-preview-label"><span>CONVERTED PREVIEW</span><span id="convert-preview-meta">—</span></div><div class="image-preview-frame converter-frame"><div class="image-preview-empty">Converted image preview</div><img id="convert-preview" alt="Converted image preview" hidden><div class="image-loading" id="convert-loading" hidden><span class="spinner"></span>Converting…</div></div></div></div>
+          <div class="image-action-line"><p class="image-action-status" id="convert-status" role="status" aria-live="polite">Choose an image format to convert.</p><button type="button" class="download-button image-download-button" id="convert-download" disabled><span>Download converted image</span><span class="button-arrow">→</span></button></div>
+        </section>
+
+        <section class="image-panel" id="image-panel-edit" role="tabpanel" aria-labelledby="image-tab-edit" data-image-panel="edit" hidden>
+          <div class="image-panel-heading"><div><h2>Rotate, Flip &amp; Resize</h2><p>Make quick orientation and dimension adjustments.</p></div><span class="image-output-chip">LIVE PREVIEW</span></div>
+          <div class="transform-controls">
+            <div class="transform-button-group" aria-label="Rotate and flip image">
+              <button type="button" class="transform-button" id="rotate-left" disabled><span>↶</span> Rotate 90° Left</button>
+              <button type="button" class="transform-button" id="rotate-right" disabled><span>↷</span> Rotate 90° Right</button>
+              <button type="button" class="transform-button" id="flip-horizontal" disabled><span>↔</span> Flip Horizontal</button>
+              <button type="button" class="transform-button" id="flip-vertical" disabled><span>↕</span> Flip Vertical</button>
+            </div>
+            <div class="resize-controls">
+              <label class="dimension-field" for="resize-width"><span>Width</span><div><input id="resize-width" type="number" min="1" max="8192" placeholder="Width" disabled><span>px</span></div></label>
+              <label class="dimension-field" for="resize-height"><span>Height</span><div><input id="resize-height" type="number" min="1" max="8192" placeholder="Height" disabled><span>px</span></div></label>
+              <label class="aspect-lock"><input id="lock-aspect" type="checkbox" checked disabled><span class="custom-checkbox" aria-hidden="true"></span><span>Lock aspect ratio</span></label>
+            </div>
+          </div>
+          <div class="image-preview-grid single-preview-grid"><div class="image-preview-card"><div class="image-preview-label"><span>EDITED PREVIEW</span><span id="edit-preview-meta">—</span></div><div class="image-preview-frame converter-frame"><div class="image-preview-empty">Edited image preview</div><img id="edit-preview" alt="Rotated, flipped, and resized image preview" hidden><div class="image-loading" id="edit-loading" hidden><span class="spinner"></span>Updating…</div></div></div></div>
+          <div class="image-action-line"><p class="image-action-status" id="edit-status" role="status" aria-live="polite">Choose an image to start editing.</p><button type="button" class="download-button image-download-button" id="edit-download" disabled><span>Download edited image</span><span class="button-arrow">→</span></button></div>
+        </section>
+        <div class="image-workspace-bottom"><span><i></i>100% in-browser processing</span><span>No files uploaded or stored</span><span>Free, no watermark</span></div>
+      </div>
+    </section>
+
+    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+
+    <section class="shell how-section image-how-section" id="how-to">
+      <div class="how-intro"><p class="section-kicker">QUICK EDITS, NO UPLOADS</p><h2>How to use the online image tools</h2><p>Make common image changes for applications, websites, and everyday sharing.</p></div>
+      <div class="how-steps">
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Choose an image</h3><p>Browse for an image or drag it into the upload area. Supported image files are processed on your device.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Pick a tool and adjust</h3><p>Choose Compress Image, Format Converter, or Rotate, Flip &amp; Resize. Use the controls to preview your changes.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Preview and download</h3><p>Check the output preview and file details, then download your edited image when it is ready.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Image quality note</strong> — JPG and WebP are compressed formats, while PNG preserves lossless image data and may not get smaller from a quality adjustment. Always keep your original image as a backup.</p></div>
+    </section>
+
+    <section class="shell faq-section image-faq-section" id="faq">
+      <div class="faq-heading"><p class="section-kicker">GOOD TO KNOW</p><h2>Image tools FAQ</h2><p>Quick answers about image compression and editing.</p></div>
+      <div class="faq-list">
+        <details><summary>How can I compress an image without uploading it?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Open Compress Image, choose a file, and adjust the quality slider. The preview and file-size comparison update in your browser, where you can download the compressed result.</p></details>
+        <details><summary>Can I convert a transparent PNG to JPG?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Choose JPG in Format Converter. Since JPG does not support transparency, transparent areas are automatically filled with solid white.</p></details>
+        <details><summary>How do I resize an image and keep its proportions?<span class="faq-plus" aria-hidden="true">+</span></summary><p>In Rotate, Flip &amp; Resize, leave Lock aspect ratio checked, then change the width or height. The other dimension updates to preserve the original proportions.</p></details>
+        <details><summary>Are my images uploaded or saved on a server?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Image decoding, editing, and export use the HTML Canvas API in your browser. PixelPrep does not upload or store your image files.</p></details>
+        <details><summary>Why did my PNG not get smaller when I changed quality?<span class="faq-plus" aria-hidden="true">+</span></summary><p>PNG is a lossless format, and browsers do not apply the Canvas quality setting to PNG exports. Use WebP or JPG in the converter when you need a smaller file; JPG fills transparent areas with white.</p></details>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="../js/common.js"></script>
+  <script src="../js/image-tools.js"></script>
+</body>
+</html>

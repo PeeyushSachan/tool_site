@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Use free online everyday calculators and text tools. Calculate age, percentages and discounts, create QR codes, and count or change text—all processed locally in your browser.">
+  <title>Free Everyday Helpers — Age, Discount, QR &amp; Word Tools | PixelPrep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my exact age?","acceptedAnswer":{"@type":"Answer","text":"Enter your date of birth and the date to calculate age as of. The age calculator shows years, months, days, total days lived, and days until your next birthday."}},{"@type":"Question","name":"How do I calculate a discount and final price?","acceptedAnswer":{"@type":"Answer","text":"Choose the discount calculator mode, enter the original price and discount percentage, and see the final price and amount saved update as you type."}},{"@type":"Question","name":"Are my text and calculator values uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. The age, percentage, QR code, and text tools run locally in your browser. The QR library is loaded from a CDN, but the text you enter is not sent to a server."}}]}
+  </script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="shell workspace-section helper-tools-section tool-page-section" id="everyday-helpers" aria-labelledby="helpers-title">
+      <div class="workspace-heading">
+        <div><div class="live-label"><span></span> FREE EVERYDAY TOOLS</div><h1 class="workspace-title" id="helpers-title">Everyday helpers for the little things</h1><p>Quick answers and handy tools, all together in one place.</p></div>
+        <div class="helper-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>100% Private: Runs locally in your browser</div>
+      </div>
+
+      <div class="workspace-card helper-workspace-card">
+        <div class="helper-tabs" role="tablist" aria-label="Everyday helper tools">
+          <button type="button" class="helper-tab active" id="helper-tab-age" role="tab" aria-selected="true" aria-controls="helper-panel-age" data-helper-tab="age"><span>◷</span> Age Calculator</button>
+          <button type="button" class="helper-tab" id="helper-tab-percent" role="tab" aria-selected="false" aria-controls="helper-panel-percent" data-helper-tab="percent" tabindex="-1"><span>%</span> Percentage &amp; Discount</button>
+          <button type="button" class="helper-tab" id="helper-tab-qr" role="tab" aria-selected="false" aria-controls="helper-panel-qr" data-helper-tab="qr" tabindex="-1"><span>▦</span> QR Code</button>
+          <button type="button" class="helper-tab" id="helper-tab-words" role="tab" aria-selected="false" aria-controls="helper-panel-words" data-helper-tab="words" tabindex="-1"><span>¶</span> Word &amp; Case Counter</button>
+        </div>
+
+        <section class="helper-panel" id="helper-panel-age" role="tabpanel" aria-labelledby="helper-tab-age" data-helper-panel="age">
+          <div class="helper-panel-heading"><div><h2>Age Calculator</h2><p>Find your exact age on any date, plus a countdown to your next birthday.</p></div><span class="helper-chip">CALENDAR-ACCURATE</span></div>
+          <div class="helper-date-fields">
+            <label class="helper-field" for="age-birth-date"><span>Date of birth</span><input id="age-birth-date" type="date" autocomplete="bday" required></label>
+            <label class="helper-field" for="age-as-of-date"><span>Age as of date <small>Defaults to today</small></span><input id="age-as-of-date" type="date" required></label>
+          </div>
+          <p class="helper-status" id="age-status" role="status" aria-live="polite">Enter your date of birth to calculate your age.</p>
+          <div class="age-result-grid" aria-live="polite">
+            <div class="age-result-card age-result-featured"><span>YOUR AGE</span><strong><b id="age-years">—</b><small>years</small><b id="age-months">—</b><small>months</small><b id="age-days">—</b><small>days</small></strong></div>
+            <div class="age-result-card"><span>TOTAL DAYS LIVED</span><strong id="age-total-days">—</strong><small>days</small></div>
+            <div class="age-result-card"><span>DAYS UNTIL NEXT BIRTHDAY</span><strong id="age-next-birthday-days">—</strong><small id="age-next-birthday-date">Add your birth date</small></div>
+          </div>
+        </section>
+
+        <section class="helper-panel" id="helper-panel-percent" role="tabpanel" aria-labelledby="helper-tab-percent" data-helper-panel="percent" hidden>
+          <div class="helper-panel-heading"><div><h2>Percentage &amp; Discount Calculator</h2><p>Choose a quick calculation—results update as you type.</p></div><span class="helper-chip">INSTANT MATH</span></div>
+          <div class="percent-mode-tabs" role="group" aria-label="Choose a percentage calculation">
+            <button type="button" class="percent-mode active" aria-pressed="true" data-percent-mode="of">What is X% of Y?</button>
+            <button type="button" class="percent-mode" aria-pressed="false" data-percent-mode="discount">Original price − discount</button>
+          </div>
+          <div class="percent-mode-panel" data-percent-panel="of">
+            <div class="helper-number-fields"><label class="helper-field" for="percent-of-rate"><span>Percentage (X)</span><div class="number-input-wrap"><input id="percent-of-rate" type="number" step="any" placeholder="e.g. 15" inputmode="decimal"><span>%</span></div></label><span class="math-symbol">of</span><label class="helper-field" for="percent-of-value"><span>Number (Y)</span><input id="percent-of-value" type="number" step="any" placeholder="e.g. 240" inputmode="decimal"></label></div>
+            <div class="calculation-result"><span>RESULT</span><strong id="percent-of-result">—</strong><p id="percent-of-equation">Enter both numbers to calculate.</p></div>
+            <p class="helper-status" id="percent-of-status" role="status" aria-live="polite">Enter a percentage and a number.</p>
+          </div>
+          <div class="percent-mode-panel" data-percent-panel="discount" hidden>
+            <div class="helper-number-fields"><label class="helper-field" for="discount-original-price"><span>Original price <small>Any currency</small></span><input id="discount-original-price" type="number" min="0" step="any" placeholder="e.g. 80" inputmode="decimal"></label><span class="math-symbol">−</span><label class="helper-field" for="discount-rate"><span>Discount</span><div class="number-input-wrap"><input id="discount-rate" type="number" min="0" max="100" step="any" placeholder="e.g. 25" inputmode="decimal"><span>%</span></div></label></div>
+            <div class="discount-result-grid"><div class="calculation-result discount-final-result"><span>FINAL PRICE</span><strong id="discount-final-price">—</strong><p>After discount</p></div><div class="calculation-result"><span>YOU SAVE</span><strong id="discount-savings">—</strong><p id="discount-savings-percent">Enter a price and discount.</p></div></div>
+            <p class="helper-status" id="discount-status" role="status" aria-live="polite">Enter an original price and discount percentage.</p>
+          </div>
+        </section>
+
+        <section class="helper-panel" id="helper-panel-qr" role="tabpanel" aria-labelledby="helper-tab-qr" data-helper-panel="qr" hidden>
+          <div class="helper-panel-heading"><div><h2>QR Code Generator</h2><p>Enter text or a web address to create a scannable QR code.</p></div><span class="helper-chip">LIVE PREVIEW</span></div>
+          <div class="qr-layout">
+            <div class="qr-input-column"><label class="helper-field" for="qr-content"><span>Text or URL</span><textarea id="qr-content" rows="5" maxlength="1200" placeholder="https://example.com or any short message"></textarea></label><div class="qr-input-footer"><span id="qr-character-count">0 / 1,200</span><span>Keep it short for an easier-to-scan code</span></div><p class="helper-status" id="qr-status" role="status" aria-live="polite">Type something to make your QR code.</p><button type="button" class="download-button helper-download-button" id="qr-download" disabled><span>Download PNG</span><span class="button-arrow">→</span></button></div>
+            <div class="qr-preview-card"><div class="qr-preview-label">YOUR QR CODE</div><div class="qr-preview-frame"><div id="qr-code-output" aria-label="QR code preview"></div><span class="qr-empty-state" id="qr-empty-state">Your QR code<br>will appear here</span></div><p>Scan with your phone camera to test it.</p></div>
+          </div>
+        </section>
+
+        <section class="helper-panel" id="helper-panel-words" role="tabpanel" aria-labelledby="helper-tab-words" data-helper-panel="words" hidden>
+          <div class="helper-panel-heading"><div><h2>Word &amp; Case Counter</h2><p>Write, count, and quickly change the case of your text.</p></div><span class="helper-chip">LIVE COUNTS</span></div>
+          <label class="helper-field word-input-label" for="word-text"><span>Your text</span><textarea id="word-text" rows="9" placeholder="Start typing or paste your text here…"></textarea></label>
+          <div class="word-count-grid" aria-live="polite"><div><span>WORDS</span><strong id="word-count">0</strong></div><div><span>CHARACTERS</span><strong id="character-count">0</strong></div><div><span>WITHOUT SPACES</span><strong id="character-no-spaces">0</strong></div><div><span>READING TIME</span><strong id="reading-time">0 min</strong></div></div>
+          <div class="word-actions"><div class="case-actions"><button type="button" class="utility-button" id="text-uppercase">UPPERCASE</button><button type="button" class="utility-button" id="text-lowercase">lowercase</button><button type="button" class="utility-button" id="text-titlecase">Title Case</button></div><div class="text-actions"><button type="button" class="utility-button utility-clear" id="text-clear">Clear</button><button type="button" class="utility-button utility-copy" id="text-copy"><span id="copy-button-label">Copy Text</span></button></div></div>
+          <p class="helper-status" id="word-status" role="status" aria-live="polite">Your counts update as you type.</p>
+        </section>
+        <div class="helper-workspace-bottom"><span><i></i>Calculations happen on this device</span><span>Your text stays private</span><span>No sign-up, no server</span></div>
+      </div>
+    </section>
+
+    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+
+    <section class="shell how-section helper-how-section" id="how-to">
+      <div class="how-intro"><p class="section-kicker">SMALL TASKS, MADE SIMPLE</p><h2>How to use Everyday Helpers</h2><p>Pick a tab for the quick calculator or text utility you need.</p></div>
+      <div class="how-steps">
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Choose a helper</h3><p>Open the Age Calculator, Percentage &amp; Discount Calculator, QR Code Generator, or Word &amp; Case Counter tab.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Enter your details or text</h3><p>Fill in the requested dates and numbers, type a message or URL, or add text to the counter. Results appear immediately.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Use or copy your result</h3><p>Download your QR code as a PNG, copy text to your clipboard, or read the calculator result right on the page.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Private by design</strong> — Your dates, calculations, QR content, and text are processed locally. QR Code Generator loads its small rendering library from a CDN; your QR content is not sent to that service.</p></div>
+    </section>
+
+    <section class="shell faq-section helper-faq-section" id="faq">
+      <div class="faq-heading"><p class="section-kicker">GOOD TO KNOW</p><h2>Everyday Helpers FAQ</h2><p>Answers about the calculators, QR codes, and text tools.</p></div>
+      <div class="faq-list">
+        <details><summary>How do I calculate my exact age in years, months, and days?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Enter your date of birth and, if needed, change the Age as of Date. The calculator shows calendar years, months, and days, total days lived, and a countdown to your next birthday. Future dates of birth are not accepted.</p></details>
+        <details><summary>How do I find a percentage or sale price?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Choose What is X% of Y? to calculate a percentage of a number, or choose Original price − discount to see the final price and how much you save. Both modes update as you type.</p></details>
+        <details><summary>Can I download the QR code as an image?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Enter text or a URL, wait for the QR preview, then select Download PNG. Scan the code with your phone before sharing it.</p></details>
+        <details><summary>How is estimated reading time calculated?<span class="faq-plus" aria-hidden="true">+</span></summary><p>The counter estimates reading time using an average pace of 200 words per minute. It is an estimate; actual reading speed varies by person and text.</p></details>
+        <details><summary>Is anything I type uploaded or saved?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. The calculators and text counter run locally in your browser. QR rendering uses a client-side library, and the text or URL you enter is not submitted to a server.</p></details>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="../js/common.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../js/everyday-helpers.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Free browser-based PDF tools: turn JPG and PNG images into a PDF, merge PDF files, and extract pages. Private, fast, and processed locally.">
+  <title>Free PDF Toolkit — Merge, Split &amp; Images to PDF | PixelPrep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="shell workspace-section pdf-toolkit-section tool-page-section" id="pdf-toolkit" aria-labelledby="pdf-toolkit-title">
+      <div class="workspace-heading">
+        <div><div class="live-label"><span></span> FREE PDF TOOLS</div><h1 class="workspace-title" id="pdf-toolkit-title">Free PDF Toolkit: Merge, Split &amp; Images to PDF</h1><p>Convert images, combine documents, or extract just the pages you need.</p></div>
+        <div class="pdf-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>Processed locally in your browser</div>
+      </div>
+
+      <div class="workspace-card pdf-workspace-card">
+        <div class="pdf-tabs" role="tablist" aria-label="PDF tools">
+          <button type="button" class="pdf-tab active" id="tab-images" role="tab" aria-selected="true" aria-controls="panel-images" data-pdf-tab="images"><span>▧</span> Images to PDF</button>
+          <button type="button" class="pdf-tab" id="tab-merge" role="tab" aria-selected="false" aria-controls="panel-merge" data-pdf-tab="merge" tabindex="-1"><span>⊕</span> Merge PDF</button>
+          <button type="button" class="pdf-tab" id="tab-split" role="tab" aria-selected="false" aria-controls="panel-split" data-pdf-tab="split" tabindex="-1"><span>✂</span> Split PDF</button>
+        </div>
+
+        <div class="pdf-panel" id="panel-images" role="tabpanel" aria-labelledby="tab-images" data-pdf-panel="images">
+          <div class="pdf-tool-intro"><div><h2>Turn images into one PDF</h2><p>Add JPG or PNG images. Each image gets its own page, in the order shown.</p></div><span class="pdf-format-chip">JPG · PNG</span></div>
+          <input id="pdf-image-files" type="file" accept="image/jpeg,image/png,.jpg,.jpeg,.png" multiple hidden>
+          <div class="pdf-drop-zone" id="pdf-image-drop" role="button" tabindex="0" aria-label="Choose or drop JPG and PNG images">
+            <span class="pdf-upload-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 14.5v3A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5v-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Drop your images here</strong><span>or <button type="button" class="text-action" id="pdf-image-browse">browse files</button></span><small>Select multiple JPG or PNG images · max 20 MB each</small>
+          </div>
+          <div class="pdf-file-grid" id="pdf-image-list" aria-label="Selected images"></div>
+          <div class="pdf-action-row"><p class="pdf-status" id="pdf-image-status" role="status" aria-live="polite">Add one or more images to begin.</p><div class="pdf-actions"><button type="button" class="pdf-clear-button" id="pdf-image-clear" hidden>Clear all</button><button type="button" class="download-button pdf-action-button" id="pdf-image-action" disabled><span>Create PDF</span><span class="button-arrow">→</span></button></div></div>
+        </div>
+
+        <div class="pdf-panel" id="panel-merge" role="tabpanel" aria-labelledby="tab-merge" data-pdf-panel="merge" hidden>
+          <div class="pdf-tool-intro"><div><h2>Combine PDFs into one file</h2><p>Choose two or more PDF files. Drag them in the list to set the page order.</p></div><span class="pdf-format-chip">PDF</span></div>
+          <input id="pdf-merge-files" type="file" accept="application/pdf,.pdf" multiple hidden>
+          <div class="pdf-drop-zone compact" id="pdf-merge-drop" role="button" tabindex="0" aria-label="Choose or drop PDF files">
+            <span class="pdf-upload-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5v5h5M8.5 13h7M8.5 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><strong>Drop PDF files here</strong><span>or <button type="button" class="text-action" id="pdf-merge-browse">browse files</button></span><small>PDF files only · max 100 MB each</small>
+          </div>
+          <div class="pdf-file-list" id="pdf-merge-list" aria-label="PDFs to merge"></div>
+          <div class="pdf-action-row"><p class="pdf-status" id="pdf-merge-status" role="status" aria-live="polite">Add at least two PDFs to begin.</p><div class="pdf-actions"><button type="button" class="pdf-clear-button" id="pdf-merge-clear" hidden>Clear all</button><button type="button" class="download-button pdf-action-button" id="pdf-merge-action" disabled><span>Merge PDFs</span><span class="button-arrow">→</span></button></div></div>
+        </div>
+
+        <div class="pdf-panel" id="panel-split" role="tabpanel" aria-labelledby="tab-split" data-pdf-panel="split" hidden>
+          <div class="pdf-tool-intro"><div><h2>Extract pages from a PDF</h2><p>Choose a PDF, then list the pages you want in your new file.</p></div><span class="pdf-format-chip">PDF</span></div>
+          <input id="pdf-split-file" type="file" accept="application/pdf,.pdf" hidden>
+          <div class="pdf-split-layout">
+            <div class="pdf-drop-zone compact" id="pdf-split-drop" role="button" tabindex="0" aria-label="Choose or drop one PDF file">
+              <span class="pdf-upload-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 3.5h7l4 4v13H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5v5h5M8.5 13h7M8.5 16.5h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><strong>Drop a PDF here</strong><span>or <button type="button" class="text-action" id="pdf-split-browse">browse files</button></span><small>One PDF · max 100 MB</small>
+            </div>
+            <div class="pdf-split-controls">
+              <div class="pdf-selected-document" id="pdf-split-document" hidden><span class="pdf-file-icon">PDF</span><span class="pdf-document-name" id="pdf-split-name"></span><button type="button" class="remove-file" id="pdf-split-remove" aria-label="Remove PDF">×</button></div>
+              <div class="pdf-page-count" id="pdf-split-page-count"><span class="count-number">—</span><span>total pages</span></div>
+              <label class="pdf-range-label" for="pdf-split-range">Pages to extract</label>
+              <input class="pdf-range-input" id="pdf-split-range" type="text" placeholder="e.g. 1-2, 4" autocomplete="off" disabled>
+              <small class="pdf-range-help">Enter page numbers or ranges separated by commas.</small>
+            </div>
+          </div>
+          <div class="pdf-action-row"><p class="pdf-status" id="pdf-split-status" role="status" aria-live="polite">Choose a PDF to see its page count.</p><div class="pdf-actions"><button type="button" class="download-button pdf-action-button" id="pdf-split-action" disabled><span>Extract pages</span><span class="button-arrow">→</span></button></div></div>
+        </div>
+        <div class="pdf-workspace-bottom"><span><i></i>100% in-browser processing</span><span>Your files are never uploaded or stored</span><span>Free, no watermark</span></div>
+      </div>
+    </section>
+
+    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+
+    <section class="shell how-section pdf-how-section" id="pdf-how-to">
+      <div class="how-intro"><p class="section-kicker">PDF TASKS, SIMPLIFIED</p><h2>How to use the PDF toolkit</h2><p>Convert, combine, or extract PDF pages without uploading your documents.</p></div>
+      <div class="how-steps">
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Choose a PDF tool</h3><p>Select Images to PDF, Merge PDF, or Split PDF from the tabs. Each tool works independently in your browser.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Add images or PDF files</h3><p>Browse for files or drag and drop them into the upload area. For merging, add at least two PDFs and arrange them in order.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Create and download your file</h3><p>For splitting, enter page numbers and ranges such as 1-2, 4. Start the task and download your new PDF when processing finishes.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Privacy first</strong> — PDF processing happens locally in your browser using pdf-lib. Files are not sent to or stored on a server. Keep your original documents as a backup.</p></div>
+    </section>
+
+    <section class="shell faq-section pdf-faq-section" id="pdf-faq">
+      <div class="faq-heading"><p class="section-kicker">PDF TOOLKIT FAQ</p><h2>Questions about our free PDF tools</h2><p>Answers about converting images, merging documents, and extracting pages.</p></div>
+      <div class="faq-list">
+        <details><summary>How do I convert multiple JPG or PNG images into one PDF?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Open the Images to PDF tab, add one or more JPG or PNG images, and check the thumbnail order. Select Create PDF to generate a document with one image per page, then download it.</p></details>
+        <details><summary>How can I merge PDF files in my browser?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Open Merge PDF, add at least two PDF files, arrange the documents in the order you want, and select Merge PDFs. The combined PDF is created locally and can be downloaded when ready.</p></details>
+        <details><summary>How do I split a PDF and extract specific pages?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Choose a PDF in the Split PDF tab and note its page count. Enter page numbers and ranges separated by commas, such as 1-2, 4, then select Extract pages to download a PDF containing the selected pages.</p></details>
+        <details><summary>Are my documents uploaded or stored anywhere?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. The toolkit uses pdf-lib in your browser to read and create files locally. Your documents are not sent to or stored on PixelPrep servers.</p></details>
+        <details><summary>Why can't this tool open my PDF?<span class="faq-plus" aria-hidden="true">+</span></summary><p>The file may be damaged, password-protected, or not actually a PDF. Try opening it in a PDF reader first and use an unlocked, valid PDF file. Very large documents may also need more memory than your browser has available.</p></details>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="../js/common.js"></script>
+  <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+  <script src="../js/pdf-toolkit.js"></script>
+</body>
+</html>
