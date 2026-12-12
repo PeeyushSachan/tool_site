@@ -104,7 +104,7 @@
       const body = encodeURIComponent(`From: ${formData.get('name')} (${formData.get('email')})\n\n${formData.get('message')}`);
       status.textContent = 'Your email app should open with the message ready to send. This form does not submit data to a server.';
       status.className = 'contact-form-status success';
-      window.location.href = `mailto:hello@pixelprep.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:hello@pixelprep.tech?subject=${subject}&body=${body}`;
     });
   }
 })();

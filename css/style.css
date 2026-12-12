@@ -494,3 +494,8 @@ a.tool-card:hover{transform:translateY(-3px);border-color:#cfc9fb;box-shadow:0 1
 	.contact-form-card{padding:17px}
 }
 @media(prefers-reduced-motion:reduce){.header-nav,.menu-toggle span,.home-tool-card,.open-tool-link span{transition:none!important}}
+
+
+/*..invoice genrator.....*/
+
+
