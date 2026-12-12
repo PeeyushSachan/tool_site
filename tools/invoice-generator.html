@@ -110,6 +110,9 @@ table.e td{padding:8px 4px;vertical-align:top}
   [data-site-header], [data-site-footer] {
     display: none !important;
   }
+  .ad-shell, .how-section, .faq-section, .explore-tools-section {
+    display: none !important;
+  }
 }
 </style>
 </head>
@@ -203,6 +206,46 @@ table.e td{padding:8px 4px;vertical-align:top}
 </div>
 <div class="modal" id="crop" hidden role="dialog" aria-label="Crop image"><div class="box"><canvas id="cropCv"></canvas><div style="display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap"><select id="cropRatio" style="width:auto"><option value="0">Free</option><option value="1">Square</option><option value="1.5">3:2</option><option value="3">3:1</option><option value="o">Original</option></select><span class="msg" style="flex:1;min-width:120px">Drag corners to resize, drag inside to move.</span><button class="btn" id="cropCancel" style="width:auto;padding:8px 16px">Cancel</button><button class="btn p" id="cropOk" style="width:auto;padding:8px 16px">Apply</button></div></div></div>
 <div id="cap" style="position:fixed;left:-10000px;top:0;width:794px"></div>
+
+  <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+
+  <section class="shell how-section invoice-how-section" id="how-to">
+    <div class="how-intro"><p class="section-kicker">EASY AS 1, 2, 3</p><h2>How to Create an Invoice</h2><p>Build a polished invoice or estimate in your browser and save a PDF for your records or client.</p></div>
+    <div class="how-steps">
+      <article class="how-step"><span class="how-step-number">01</span><div><h3>Enter business and client details</h3><p>Add your business and client information, invoice number, date, and payment terms. Upload and crop your business logo if you want to include it.</p></div></article>
+      <article class="how-step"><span class="how-step-number">02</span><div><h3>Add items, tax, and currency</h3><p>Enter line items, rates, and quantities, then set any discount, GST or other tax percentage, and the currency for the invoice.</p></div></article>
+      <article class="how-step"><span class="how-step-number">03</span><div><h3>Preview and download your PDF</h3><p>Review the live invoice preview, check the totals and visible details, then download a clean PDF with no watermark.</p></div></article>
+    </div>
+  </section>
+
+  <section class="shell how-section invoice-guide-section" id="invoice-guide">
+    <div class="how-intro"><p class="section-kicker">A PRACTICAL BILLING GUIDE</p><h2>A free invoice generator for everyday business</h2><p>Create a clear invoice or estimate for client work without installing accounting software or handing billing details to an online form service.</p></div>
+    <div class="why-grid">
+      <article class="why-card"><div><h3>Made for freelancers and small teams</h3><p>Independent designers, developers, consultants, tutors, photographers, and other freelancers can use the invoice generator to document project fees, hourly work, retainers, or one-off services. Small businesses can prepare a straightforward bill for products and services, while agencies can issue consistent client-facing invoices for milestones, recurring work, or campaign expenses. Add the supplier and customer details that make sense for your transaction, along with an invoice number, date, and payment terms. A simple, readable document helps both sides understand what is being billed and when payment is expected.</p></div></article>
+      <article class="why-card"><div><h3>INR, multiple currencies, tax, and discounts</h3><p>Choose Indian Rupees (INR ₹) or another supported currency, including USD, EUR, GBP, AED, AUD, and CAD. Add each line item's description, rate, and quantity; the totals update as you edit. A percentage discount or fixed amount can be applied, followed by a configurable percentage tax. This is useful for GST-oriented billing workflows, but the tool does not determine tax eligibility, place of supply, invoice numbering rules, or statutory compliance. Confirm the correct GST rate, tax split, registration details, and required fields with your accountant or current official guidance before issuing a legal tax invoice.</p></div></article>
+      <article class="why-card"><div><h3>Personalize the document</h3><p>Choose a preset accent color or enter a custom color to coordinate the invoice with your brand. Upload a business logo and use the built-in crop controls to frame it neatly. You can also add a signature image, crop it to the relevant area, and optionally include a printed name underneath. Add notes for a project reference, delivery detail, or payment reminder. The preview makes it easier to check spacing, line items, balances, and branding before you create the PDF. Fields that are left empty are omitted from the final invoice, so you can keep the document focused on details that apply.</p></div></article>
+      <article class="why-card"><div><h3>Private, quick, and watermark-free</h3><p>Invoice details, calculations, logo and signature images, preview rendering, and PDF creation are handled in your browser on your device. The invoice contents are not uploaded to a PixelPrep server or saved to a PixelPrep account. Download the finished PDF to your own device and store or share it using your usual business process. There is no sign-up and no watermark on the exported document. Because the browser does not act as an accounting ledger, it does not retain an invoice history: keep your downloaded copy and any source records in a secure place, and review the PDF before sending it to a client.</p></div></article>
+    </div>
+    <div class="help-note"><span>✦</span><p><strong>Good practice:</strong> confirm your applicable tax requirements, payment terms, and mandatory invoice fields before sending a bill. PixelPrep helps prepare a document; it does not provide tax, legal, or accounting advice.</p></div>
+    <p>Use a unique invoice number, verify each line item and tax total, and retain a secure copy of the downloaded PDF.</p>
+  </section>
+
+  <section class="shell faq-section invoice-faq-section" id="invoice-faq">
+    <div class="faq-heading"><p class="section-kicker">INVOICE GENERATOR FAQ</p><h2>Questions about creating invoices</h2><p>Answers about pricing, tax, privacy, images, and your PDF.</p></div>
+    <div class="faq-list">
+      <details><summary>Is the invoice generator free, and does the PDF have a watermark?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. PixelPrep's invoice generator is free to use, does not require an account, and downloads a clean PDF without a PixelPrep watermark.</p></details>
+      <details><summary>Does it support Indian Rupees (₹) and GST?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Select INR ₹ or another supported currency. You can add a configurable percentage tax and a discount. Check the applicable GST rate, tax details, and legal invoice requirements for your transaction before issuing the PDF.</p></details>
+      <details><summary>Is my client or billing data uploaded to a server?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Invoice information, calculations, image handling, preview, and PDF generation are processed locally in your browser. The invoice data is not uploaded to or stored on a PixelPrep server.</p></details>
+      <details><summary>How do I add my business logo and signature?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Select the logo or signature upload area in the invoice editor and choose an image from your device. Use Crop to frame it, then apply the crop; the signature can also include an optional printed name.</p></details>
+      <details><summary>Can I hide empty fields in the final PDF?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Optional business, client, date, note, logo, and signature details that you leave blank are omitted from the rendered invoice where applicable. Review the preview to confirm the final layout.</p></details>
+      <details><summary>Does the invoice generator guarantee GST compliance?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. It provides editable invoice fields and percentage tax calculations, but it does not validate GST registration, tax rates, place of supply, or statutory invoice rules. Verify those details with official guidance or a qualified professional.</p></details>
+    </div>
+  </section>
+
+  <section class="shell how-section explore-tools-section" id="explore-tools">
+    <div class="how-intro"><p class="section-kicker">MORE FREE UTILITIES</p><h2>Explore More Free Tools</h2><p>Move between useful, browser-based tools from PixelPrep.</p></div>
+    <div class="why-grid"><article class="why-card"><div><h3><a href="../index.html">PixelPrep Homepage</a></h3><p>Browse the complete collection of free tools.</p></div></article><article class="why-card"><div><h3><a href="photo-resizer.html">Photo Resizer</a></h3><p>Resize photos and signatures to a selected KB limit.</p></div></article><article class="why-card"><div><h3><a href="pdf-toolkit.html">PDF Toolkit</a></h3><p>Convert images to PDF, merge PDFs, or extract pages.</p></div></article><article class="why-card"><div><h3><a href="image-tools.html">Image Tools</a></h3><p>Compress, convert, rotate, flip, or resize images.</p></div></article><article class="why-card"><div><h3><a href="everyday-helpers.html">Everyday Helpers</a></h3><p>Calculate, create QR codes, and work with text.</p></div></article></div>
+  </section>
 
 <div data-site-footer></div>
 <script src="../js/common.js"></script>
@@ -452,6 +495,9 @@ window.addEventListener("resize",drawPreviews);
 $("date").valueAsDate=new Date();
 items.push({desc:"",more:"",rate:0,qty:1});
 renderItems();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the invoice generator free, and does the PDF have a watermark?","acceptedAnswer":{"@type":"Answer","text":"Yes. PixelPrep's invoice generator is free to use, does not require an account, and downloads a clean PDF without a PixelPrep watermark."}},{"@type":"Question","name":"Does it support Indian Rupees (₹) and GST?","acceptedAnswer":{"@type":"Answer","text":"Yes. Select INR ₹ or another supported currency. You can add a configurable percentage tax and a discount. Check the applicable GST rate, tax details, and legal invoice requirements for your transaction before issuing the PDF."}},{"@type":"Question","name":"Is my client or billing data uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Invoice information, calculations, image handling, preview, and PDF generation are processed locally in your browser. The invoice data is not uploaded to or stored on a PixelPrep server."}},{"@type":"Question","name":"How do I add my business logo and signature?","acceptedAnswer":{"@type":"Answer","text":"Select the logo or signature upload area in the invoice editor and choose an image from your device. Use Crop to frame it, then apply the crop; the signature can also include an optional printed name."}},{"@type":"Question","name":"Can I hide empty fields in the final PDF?","acceptedAnswer":{"@type":"Answer","text":"Yes. Optional business, client, date, note, logo, and signature details that you leave blank are omitted from the rendered invoice where applicable. Review the preview to confirm the final layout."}},{"@type":"Question","name":"Does the invoice generator guarantee GST compliance?","acceptedAnswer":{"@type":"Answer","text":"No. It provides editable invoice fields and percentage tax calculations, but it does not validate GST registration, tax rates, place of supply, or statutory invoice rules. Verify those details with official guidance or a qualified professional."}}]}
 </script>
 </body>
 </html>

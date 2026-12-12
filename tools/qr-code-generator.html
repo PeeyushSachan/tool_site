@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Create a free QR code from text or a URL, preview it, and download a PNG. QR generation runs locally in your browser.">
+  <title>Free QR Code Generator Online | Create &amp; Download PNG | PixelPrep</title>
+  <link rel="canonical" href="https://pixelprep.tech/tools/qr-code-generator.html">
+  <meta property="og:title" content="Free QR Code Generator Online | PixelPrep">
+  <meta property="og:description" content="Turn a URL or short message into a scannable QR code. Preview and download a PNG privately in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pixelprep.tech/tools/qr-code-generator.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"PixelPrep QR Code Generator","url":"https://pixelprep.tech/tools/qr-code-generator.html","description":"Create, preview, and download QR codes from text or a URL using browser-based generation.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <section class="shell workspace-section helper-tools-section tool-page-section" id="qr-generator" aria-labelledby="qr-title">
+      <div class="workspace-heading">
+        <div><div class="live-label"><span></span> FREE ONLINE QR CODE GENERATOR</div><h1 class="workspace-title" id="qr-title">QR Code Generator</h1><p>Turn a web address or short message into a QR code you can scan and share.</p></div>
+        <div class="helper-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>100% Private: Generated in your browser</div>
+      </div>
+      <div class="workspace-card helper-workspace-card">
+        <section class="helper-panel" aria-labelledby="qr-panel-title">
+          <div class="helper-panel-heading"><div><h2 id="qr-panel-title">Create a QR code</h2><p>Enter text or a web address to create a scannable QR code.</p></div><span class="helper-chip">LIVE PREVIEW</span></div>
+          <div class="qr-layout">
+            <div class="qr-input-column"><label class="helper-field" for="qr-content"><span>Text or URL</span><textarea id="qr-content" rows="5" maxlength="1200" placeholder="https://example.com or a short message"></textarea></label><div class="qr-input-footer"><span id="qr-character-count">0 / 1,200</span><span>Short content is easier to scan</span></div><p class="helper-status" id="qr-status" role="status" aria-live="polite">Type something to make your QR code.</p><button type="button" class="download-button helper-download-button" id="qr-download" disabled><span>Download PNG</span><span class="button-arrow">→</span></button></div>
+            <div class="qr-preview-card"><div class="qr-preview-label">YOUR QR CODE</div><div class="qr-preview-frame"><div id="qr-code-output" aria-label="QR code preview"></div><span class="qr-empty-state" id="qr-empty-state">Your QR code<br>will appear here</span></div><p>Scan with your phone camera to test it.</p></div>
+          </div>
+          <div class="helper-workspace-bottom"><span><i></i>Generated on this device</span><span>Your content stays private</span><span>No sign-up required</span></div>
+        </section>
+      </div>
+    </section>
+    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+    <section class="shell how-section helper-how-section" id="how-to">
+      <div class="how-intro"><p class="section-kicker">A CODE IN THREE STEPS</p><h2>How to Use the QR Code Generator</h2><p>Create a QR image for a link, a short note, or contact and event details.</p></div>
+      <div class="how-steps">
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Enter the content</h3><p>Type or paste a URL or message into the text box. A valid web link should include its protocol, such as https://, so scanners can open it as a website.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Review the live preview</h3><p>The QR code refreshes as you type. Keep the content concise when possible, and verify that the preview appears before downloading.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Download and test the PNG</h3><p>Choose Download PNG, then scan the saved image with a phone camera. Confirm the decoded link or message is correct before printing or sharing.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Privacy note</strong> — QR generation happens in your browser with a client-side rendering library. Your entered text or URL is not submitted to the library provider or to PixelPrep.</p></div>
+    </section>
+    <section class="shell how-section helper-guidance-section" id="qr-guide">
+      <div class="how-intro"><p class="section-kicker">QR CODE GUIDE</p><h2>Make QR codes that scan reliably</h2><p>A practical guide to creating, testing, and sharing QR codes for everyday use.</p></div>
+      <div class="why-grid">
+        <article class="why-card"><div><h3>Useful destinations for a small square</h3><p>A QR code turns a camera scan into text a person can open or copy. Common uses include linking to a business website, event page, digital menu, portfolio, product information, feedback form, or public document. It can also encode a short plain-text note such as an instruction or reference number. Decide what action you want someone to take before generating the code, then use a stable, readable destination. If a link may change later, consider linking to a page you control rather than encoding a temporary address that could become outdated.</p></div></article>
+        <article class="why-card"><div><h3>Keep the encoded content concise</h3><p>Longer content produces a denser QR pattern that can be harder to scan, especially when printed small or viewed on a low-quality display. A short URL is often more practical than a long tracking link or a large block of text. The input accepts up to 1,200 characters, but the maximum is not a recommendation to fill every character. Prefer useful, concise content and test the final PNG at the size and distance where it will actually be used. Avoid manually cropping away the quiet border around a QR code.</p></div></article>
+        <article class="why-card"><div><h3>Preview, download, and scan-test</h3><p>Use the on-page preview to confirm that the code was generated, then download the PNG file. Before adding it to a flyer or screen, scan the saved version with at least one phone camera and make sure it resolves to the intended destination. Test a printed proof at the final physical size; a code that scans on a large monitor may not scan when reduced to a tiny label. Keep enough contrast between the code and its background, and do not place a logo over the pattern unless you have tested the result.</p></div></article>
+        <article class="why-card"><div><h3>Understand privacy and public sharing</h3><p>PixelPrep creates the code locally, so the input is not uploaded to our server. However, a QR code is not an encryption or privacy feature. Anyone who can scan it may see its plain text or visit its destination. Do not encode passwords, secret tokens, private personal details, or account recovery links in a code intended for public display. Check that the destination itself uses the privacy and access controls you expect, and remember that a printed QR image can be photographed and shared by anyone who sees it.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Key features:</strong> URL and text input · live browser preview · downloadable PNG · no account · local content handling. Scan-test every downloaded code before distribution.</p></div>
+      <p>For public materials, label the code with a short call to action so people know what scanning will do. A caption such as “Open the event schedule” is clearer than presenting an unexplained square. Keep the linked page mobile-friendly, because many users scan with a phone and continue on the same device. If a code will appear in a document, check its contrast against the paper and leave margin around all four sides. Replacing an older code on a poster is not possible once it has been printed, so re-check the encoded content and the destination before sending artwork to print.</p>
+    </section>
+    <section class="shell faq-section helper-faq-section" id="faq">
+      <div class="faq-heading"><p class="section-kicker">QR CODE GENERATOR FAQ</p><h2>Questions about creating QR codes</h2><p>Answers about supported content, downloads, scanning, and privacy.</p></div>
+      <div class="faq-list">
+        <details><summary>Can I create a QR code from a website link or plain text?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Enter a URL or short text in the field. The preview updates in your browser as you type.</p></details>
+        <details><summary>How do I download the QR code?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Wait for the preview to be ready and select Download PNG. The image is saved to your device as a PNG file.</p></details>
+        <details><summary>Is my QR content sent to a server?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. QR rendering runs on your device using a client-side library. PixelPrep does not receive or store the text or URL you enter.</p></details>
+        <details><summary>Why should I keep the QR content short?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Shorter content generally creates a less dense pattern that is easier to scan, especially when the image is printed small.</p></details>
+        <details><summary>Does a QR code make its contents private?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Anyone who scans a code can read its text or follow its link. Do not encode secrets or sensitive information in a publicly shared code.</p></details>
+      </div>
+    </section>
+    <section class="shell how-section explore-tools-section" id="explore-tools">
+      <div class="how-intro"><p class="section-kicker">MORE FREE UTILITIES</p><h2>Explore More Free Tools</h2><p>Continue with other private browser tools from PixelPrep.</p></div>
+      <div class="why-grid"><article class="why-card"><div><h3><a href="../index.html">PixelPrep Homepage</a></h3><p>Browse all free tools and guides.</p></div></article><article class="why-card"><div><h3><a href="photo-resizer.html">Photo Resizer</a></h3><p>Resize photos and signatures to a selected KB limit.</p></div></article><article class="why-card"><div><h3><a href="pdf-toolkit.html">PDF Toolkit</a></h3><p>Convert images to PDF, merge files, or extract pages.</p></div></article><article class="why-card"><div><h3><a href="image-tools.html">Image Tools</a></h3><p>Compress, convert, rotate, flip, or resize images.</p></div></article><article class="why-card"><div><h3><a href="everyday-helpers.html">Percentage &amp; Word Tools</a></h3><p>Calculate percentages, discounts, and text counts.</p></div></article><article class="why-card"><div><h3><a href="age-calculator.html">Age Calculator</a></h3><p>Calculate calendar age and days until a birthday.</p></div></article><article class="why-card"><div><h3><a href="invoice-generator.html">Invoice Generator</a></h3><p>Create invoices with tax, discounts, and a clean PDF.</p></div></article></div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="../js/common.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../js/qr-code-generator.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I create a QR code from a website link or plain text?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter a URL or short text in the field. The preview updates in your browser as you type."}},{"@type":"Question","name":"How do I download the QR code?","acceptedAnswer":{"@type":"Answer","text":"Wait for the preview to be ready and select Download PNG. The image is saved to your device as a PNG file."}},{"@type":"Question","name":"Is my QR content sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. QR rendering runs on your device using a client-side library. PixelPrep does not receive or store the text or URL you enter."}},{"@type":"Question","name":"Why should I keep the QR content short?","acceptedAnswer":{"@type":"Answer","text":"Shorter content generally creates a less dense pattern that is easier to scan, especially when the image is printed small."}},{"@type":"Question","name":"Does a QR code make its contents private?","acceptedAnswer":{"@type":"Answer","text":"No. Anyone who scans a code can read its text or follow its link. Do not encode secrets or sensitive information in a publicly shared code."}}]}</script>
+</body>
+</html>

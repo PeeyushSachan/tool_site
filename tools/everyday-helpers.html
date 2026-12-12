@@ -4,57 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f8fc">
-  <meta name="description" content="Calculate age, percentages and discounts, create QR codes, and count or change text with free private online tools for everyday tasks.">
-  <title>Free Age, Discount, QR &amp; Word Tools | PixelPrep</title>
+  <meta name="description" content="Calculate percentages and discounts, count words and characters, estimate reading time, and change text case with free private browser tools.">
+  <title>Free Percentage, Discount &amp; Word Tools | PixelPrep</title>
   <link rel="canonical" href="https://pixelprep.tech/tools/everyday-helpers.html">
-  <meta property="og:title" content="Free Age, Discount, QR &amp; Word Tools | PixelPrep">
-  <meta property="og:description" content="Calculate age, percentages and discounts, create QR codes, and count or change text with free private online tools for everyday tasks.">
+  <meta property="og:title" content="Free Percentage, Discount &amp; Word Tools | PixelPrep">
+  <meta property="og:description" content="Calculate percentages and discounts, count words and characters, estimate reading time, and change text case in your browser.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pixelprep.tech/tools/everyday-helpers.html">
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebApplication","name":"PixelPrep Everyday Helpers","url":"https://pixelprep.tech/tools/everyday-helpers.html","description":"Free browser-based age, percentage, discount, QR code, and word counter utilities.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}
+    {"@context":"https://schema.org","@type":"WebApplication","name":"PixelPrep Percentage and Word Tools","url":"https://pixelprep.tech/tools/everyday-helpers.html","description":"Calculate percentages and discounts, count words and characters, estimate reading time, and change text case in your browser.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="../css/style.css">
-  <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my exact age in years, months, and days?","acceptedAnswer":{"@type":"Answer","text":"Enter your date of birth and, if needed, change the Age as of Date. The calculator shows calendar years, months, days, total days lived, and the countdown to the next birthday."}},{"@type":"Question","name":"How do I find a percentage or sale price?","acceptedAnswer":{"@type":"Answer","text":"Choose What is X% of Y? for a percentage of a number, or choose Original price minus discount to see the final price and amount saved."}},{"@type":"Question","name":"Can I download the QR code as an image?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter text or a URL, preview the QR code, and select Download PNG."}},{"@type":"Question","name":"How is estimated reading time calculated?","acceptedAnswer":{"@type":"Answer","text":"The counter estimates reading time using an average pace of 200 words per minute. Actual reading speed varies."}},{"@type":"Question","name":"Is anything I type uploaded or saved?","acceptedAnswer":{"@type":"Answer","text":"No. The calculators and text counter run locally in your browser. QR content is not submitted to a server."}}]}
-  </script>
 </head>
 <body>
   <div data-site-header></div>
   <main>
     <section class="shell workspace-section helper-tools-section tool-page-section" id="everyday-helpers" aria-labelledby="helpers-title">
       <div class="workspace-heading">
-        <div><div class="live-label"><span></span> FREE EVERYDAY TOOLS</div><h1 class="workspace-title" id="helpers-title">Everyday helpers for the little things</h1><p>Quick answers and handy tools, all together in one place.</p></div>
+        <div><div class="live-label"><span></span> FREE PERCENTAGE &amp; WORD TOOLS</div><h1 class="workspace-title" id="helpers-title">Percentage and word tools</h1><p>Work out percentages and discounts, then refine text with quick live counts.</p></div>
         <div class="helper-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>100% Private: Runs locally in your browser</div>
       </div>
 
       <div class="workspace-card helper-workspace-card">
-        <div class="helper-tabs" role="tablist" aria-label="Everyday helper tools">
-          <button type="button" class="helper-tab active" id="helper-tab-age" role="tab" aria-selected="true" aria-controls="helper-panel-age" data-helper-tab="age"><span>◷</span> Age Calculator</button>
-          <button type="button" class="helper-tab" id="helper-tab-percent" role="tab" aria-selected="false" aria-controls="helper-panel-percent" data-helper-tab="percent" tabindex="-1"><span>%</span> Percentage &amp; Discount</button>
-          <button type="button" class="helper-tab" id="helper-tab-qr" role="tab" aria-selected="false" aria-controls="helper-panel-qr" data-helper-tab="qr" tabindex="-1"><span>▦</span> QR Code</button>
+        <div class="helper-tabs" role="tablist" aria-label="Percentage and text tools">
+          <button type="button" class="helper-tab active" id="helper-tab-percent" role="tab" aria-selected="true" aria-controls="helper-panel-percent" data-helper-tab="percent"><span>%</span> Percentage &amp; Discount</button>
           <button type="button" class="helper-tab" id="helper-tab-words" role="tab" aria-selected="false" aria-controls="helper-panel-words" data-helper-tab="words" tabindex="-1"><span>¶</span> Word &amp; Case Counter</button>
         </div>
 
-        <section class="helper-panel" id="helper-panel-age" role="tabpanel" aria-labelledby="helper-tab-age" data-helper-panel="age">
-          <div class="helper-panel-heading"><div><h2>Age Calculator</h2><p>Find your exact age on any date, plus a countdown to your next birthday.</p></div><span class="helper-chip">CALENDAR-ACCURATE</span></div>
-          <div class="helper-date-fields">
-            <label class="helper-field" for="age-birth-date"><span>Date of birth</span><input id="age-birth-date" type="date" autocomplete="bday" required></label>
-            <label class="helper-field" for="age-as-of-date"><span>Age as of date <small>Defaults to today</small></span><input id="age-as-of-date" type="date" required></label>
-          </div>
-          <p class="helper-status" id="age-status" role="status" aria-live="polite">Enter your date of birth to calculate your age.</p>
-          <div class="age-result-grid" aria-live="polite">
-            <div class="age-result-card age-result-featured"><span>YOUR AGE</span><strong><b id="age-years">—</b><small>years</small><b id="age-months">—</b><small>months</small><b id="age-days">—</b><small>days</small></strong></div>
-            <div class="age-result-card"><span>TOTAL DAYS LIVED</span><strong id="age-total-days">—</strong><small>days</small></div>
-            <div class="age-result-card"><span>DAYS UNTIL NEXT BIRTHDAY</span><strong id="age-next-birthday-days">—</strong><small id="age-next-birthday-date">Add your birth date</small></div>
-          </div>
-        </section>
-
-        <section class="helper-panel" id="helper-panel-percent" role="tabpanel" aria-labelledby="helper-tab-percent" data-helper-panel="percent" hidden>
+        <section class="helper-panel" id="helper-panel-percent" role="tabpanel" aria-labelledby="helper-tab-percent" data-helper-panel="percent">
           <div class="helper-panel-heading"><div><h2>Percentage &amp; Discount Calculator</h2><p>Choose a quick calculation—results update as you type.</p></div><span class="helper-chip">INSTANT MATH</span></div>
           <div class="percent-mode-tabs" role="group" aria-label="Choose a percentage calculation">
             <button type="button" class="percent-mode active" aria-pressed="true" data-percent-mode="of">What is X% of Y?</button>
@@ -72,14 +53,6 @@
           </div>
         </section>
 
-        <section class="helper-panel" id="helper-panel-qr" role="tabpanel" aria-labelledby="helper-tab-qr" data-helper-panel="qr" hidden>
-          <div class="helper-panel-heading"><div><h2>QR Code Generator</h2><p>Enter text or a web address to create a scannable QR code.</p></div><span class="helper-chip">LIVE PREVIEW</span></div>
-          <div class="qr-layout">
-            <div class="qr-input-column"><label class="helper-field" for="qr-content"><span>Text or URL</span><textarea id="qr-content" rows="5" maxlength="1200" placeholder="https://example.com or any short message"></textarea></label><div class="qr-input-footer"><span id="qr-character-count">0 / 1,200</span><span>Keep it short for an easier-to-scan code</span></div><p class="helper-status" id="qr-status" role="status" aria-live="polite">Type something to make your QR code.</p><button type="button" class="download-button helper-download-button" id="qr-download" disabled><span>Download PNG</span><span class="button-arrow">→</span></button></div>
-            <div class="qr-preview-card"><div class="qr-preview-label">YOUR QR CODE</div><div class="qr-preview-frame"><div id="qr-code-output" aria-label="QR code preview"></div><span class="qr-empty-state" id="qr-empty-state">Your QR code<br>will appear here</span></div><p>Scan with your phone camera to test it.</p></div>
-          </div>
-        </section>
-
         <section class="helper-panel" id="helper-panel-words" role="tabpanel" aria-labelledby="helper-tab-words" data-helper-panel="words" hidden>
           <div class="helper-panel-heading"><div><h2>Word &amp; Case Counter</h2><p>Write, count, and quickly change the case of your text.</p></div><span class="helper-chip">LIVE COUNTS</span></div>
           <label class="helper-field word-input-label" for="word-text"><span>Your text</span><textarea id="word-text" rows="9" placeholder="Start typing or paste your text here…"></textarea></label>
@@ -94,48 +67,44 @@
     <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
 
     <section class="shell how-section helper-how-section" id="how-to">
-      <div class="how-intro"><p class="section-kicker">SMALL TASKS, MADE SIMPLE</p><h2>How to use Everyday Helpers</h2><p>Pick a tab for the quick calculator or text utility you need.</p></div>
+      <div class="how-intro"><p class="section-kicker">SMALL TASKS, MADE SIMPLE</p><h2>How to use the percentage and word tools</h2><p>Choose a calculator or text utility, enter information, and use the result immediately.</p></div>
       <div class="how-steps">
-        <article class="how-step"><span class="how-step-number">01</span><div><h3>Choose a helper</h3><p>Open the Age Calculator, Percentage &amp; Discount Calculator, QR Code Generator, or Word &amp; Case Counter tab.</p></div></article>
-        <article class="how-step"><span class="how-step-number">02</span><div><h3>Enter your details or text</h3><p>Fill in the requested dates and numbers, type a message or URL, or add text to the counter. Results appear immediately.</p></div></article>
-        <article class="how-step"><span class="how-step-number">03</span><div><h3>Use or copy your result</h3><p>Download your QR code as a PNG, copy text to your clipboard, or read the calculator result right on the page.</p></div></article>
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Choose a calculation or counter</h3><p>Select percentage or discount math, or open the Word &amp; Case Counter tab.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Enter numbers or text</h3><p>Supply the values for your calculation or type and paste text. Results and counts update as you work.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Review, copy, or refine</h3><p>Check the calculation, change text case, and copy the finished text when it is ready.</p></div></article>
       </div>
-      <div class="help-note"><span>✦</span><p><strong>Private by design</strong> — Your dates, calculations, QR content, and text are processed locally. QR Code Generator loads its small rendering library from a CDN; your QR content is not sent to that service.</p></div>
+      <div class="help-note"><span>✦</span><p><strong>Private by design</strong> — Percentage calculations and text processing happen locally in your browser. Your entered values and text are not submitted to a PixelPrep server.</p></div>
     </section>
 
     <section class="shell faq-section helper-faq-section" id="faq">
-      <div class="faq-heading"><p class="section-kicker">GOOD TO KNOW</p><h2>Everyday Helpers FAQ</h2><p>Answers about the calculators, QR codes, and text tools.</p></div>
+      <div class="faq-heading"><p class="section-kicker">GOOD TO KNOW</p><h2>Percentage &amp; Word Tools FAQ</h2><p>Answers about calculations, text counts, and privacy.</p></div>
       <div class="faq-list">
-        <details><summary>How do I calculate my exact age in years, months, and days?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Enter your date of birth and, if needed, change the Age as of Date. The calculator shows calendar years, months, and days, total days lived, and a countdown to your next birthday. Future dates of birth are not accepted.</p></details>
         <details><summary>How do I find a percentage or sale price?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Choose What is X% of Y? to calculate a percentage of a number, or choose Original price − discount to see the final price and how much you save. Both modes update as you type.</p></details>
-        <details><summary>Can I download the QR code as an image?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Enter text or a URL, wait for the QR preview, then select Download PNG. Scan the code with your phone before sharing it.</p></details>
+        <details><summary>How are words and characters counted?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Words are separated by whitespace. Character totals include spaces, while the separate no-spaces count excludes whitespace. Counts update as you type.</p></details>
         <details><summary>How is estimated reading time calculated?<span class="faq-plus" aria-hidden="true">+</span></summary><p>The counter estimates reading time using an average pace of 200 words per minute. It is an estimate; actual reading speed varies by person and text.</p></details>
-        <details><summary>Is anything I type uploaded or saved?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. The calculators and text counter run locally in your browser. QR rendering uses a client-side library, and the text or URL you enter is not submitted to a server.</p></details>
+        <details><summary>Is anything I calculate or type uploaded or saved?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. Percentage calculations and text processing run locally in your browser. PixelPrep does not upload your entered values or text to a server.</p></details>
       </div>
     </section>
 
     <section class="shell how-section helper-guidance-section" id="helpers-guide">
-      <div class="how-intro"><p class="section-kicker">KEY FEATURES</p><h2>Everyday answers from one private toolkit</h2><p>PixelPrep Everyday Helpers combines calendar calculations, percentage math, QR creation, and text editing into a fast browser workspace.</p></div>
+      <div class="how-intro"><p class="section-kicker">KEY FEATURES</p><h2>Quick percentage and text utilities</h2><p>PixelPrep combines everyday percentage math with a live text counter and case editor in a simple browser workspace.</p></div>
       <div class="why-grid">
-        <article class="why-card"><div><h3>Exact age and birthdays</h3><p>Enter a birth date and an optional age-as-of date to see calendar years, months, and days. This is useful for age eligibility, medical and school forms, recordkeeping, and work planning. It can also help calculate the exact exam age shown by a form. Always compare the result with the eligibility organization's own as-of date rules.</p></div></article>
         <article class="why-card"><div><h3>Percentages and discounts</h3><p>Calculate X percent of Y or enter an original price and discount percentage to see the amount saved and final price. It works for shopping, budgeting, tax estimates, performance changes, and commission comparisons. Enter a currency and retain the exact result for verification.</p></div></article>
-        <article class="why-card"><div><h3>QR codes</h3><p>Create a scannable PNG from a short URL or text. Shorter content is generally easier to scan, especially if the code will be printed. Test the downloaded code with more than one phone and at the intended print size before distributing it.</p></div></article>
         <article class="why-card"><div><h3>Text utilities</h3><p>Count words, characters, characters without spaces, and estimated reading time while typing or pasting text. Convert text to uppercase, lowercase, or title case, copy it, or clear the field. These functions are useful for application limits, captions, essays, and social posts.</p></div></article>
       </div>
-      <div class="help-note"><span>✦</span><p><strong>Key features:</strong> exact age calculation · next birthday countdown · percentage and discount math · QR PNG downloads · word and character counts · reading-time estimate · case conversion · browser-only operation.</p></div>
-      <p>For an age calculation, choose the birth date carefully and use the age-as-of date specified by the relevant form. A government exam portal may set a cut-off date, and a work visa or school enrollment form may use a different rule. The helper reports calendar age rather than a guarantee of eligibility. Leap days and month lengths are handled by the browser-date logic, but official notices remain the final source.</p>
+      <div class="help-note"><span>✦</span><p><strong>Key features:</strong> percentage-of-value calculation · discount and savings estimate · word and character counts · reading-time estimate · uppercase, lowercase, and title case · browser-only operation.</p></div>
       <p>Percentage calculations can be useful for everyday decisions, but confirm whether a quoted tax or fee is included in the original price. The discount tool calculates a percentage of the entered base amount and does not apply additional discounts, taxes, rounding policies, or currency conversions. Retain the original currency unit and complete the relevant tax or policy calculation separately.</p>
-      <p>QR codes work as short links to information; they do not make the destination information private. Anyone who scans the code can open a public URL or read the encoded text. Do not place passwords, private account links, or sensitive personal records in a QR code unless you understand where the link will lead. For text tasks, copy the final content into a backup or document because closing or refreshing the page may clear typed values.</p>
+      <p>Use the word counter to review application responses, captions, essays, or short descriptions before pasting them into another service. Character counts include spaces and punctuation; the separate no-spaces figure can help when a brief uses a different limit. Reading time is only an estimate based on 200 words per minute, so technical or unfamiliar writing may take longer. The text is held in the current page rather than saved as a document. Copy important work to a trusted file before refreshing or closing the tab.</p>
     </section>
 
     <section class="shell how-section explore-tools-section" id="explore-tools">
       <div class="how-intro"><p class="section-kicker">MORE FREE UTILITIES</p><h2>Explore More Free Tools</h2><p>Continue with other private browser tools from PixelPrep.</p></div>
-      <div class="why-grid"><article class="why-card"><div><h3><a href="../index.html">PixelPrep Homepage</a></h3><p>Browse all free tools and learning guides.</p></div></article><article class="why-card"><div><h3><a href="photo-resizer.html">Photo Resizer</a></h3><p>Resize photos and signatures to a selected KB limit.</p></div></article><article class="why-card"><div><h3><a href="pdf-toolkit.html">PDF Toolkit</a></h3><p>Convert images to PDF, merge PDFs, or extract pages.</p></div></article><article class="why-card"><div><h3><a href="image-tools.html">Image Tools</a></h3><p>Compress, convert, rotate, flip, or resize images.</p></div></article></div>
+      <div class="why-grid"><article class="why-card"><div><h3><a href="../index.html">PixelPrep Homepage</a></h3><p>Browse all free tools and learning guides.</p></div></article><article class="why-card"><div><h3><a href="age-calculator.html">Age Calculator</a></h3><p>Calculate calendar age and days until a birthday.</p></div></article><article class="why-card"><div><h3><a href="qr-code-generator.html">QR Code Generator</a></h3><p>Create and download a scannable QR code.</p></div></article><article class="why-card"><div><h3><a href="photo-resizer.html">Photo Resizer</a></h3><p>Resize photos and signatures to a selected KB limit.</p></div></article><article class="why-card"><div><h3><a href="pdf-toolkit.html">PDF Toolkit</a></h3><p>Convert images to PDF, merge PDFs, or extract pages.</p></div></article><article class="why-card"><div><h3><a href="image-tools.html">Image Tools</a></h3><p>Compress, convert, rotate, flip, or resize images.</p></div></article><article class="why-card"><div><h3><a href="invoice-generator.html">Invoice Generator</a></h3><p>Create invoices with tax, discounts, and a watermark-free PDF.</p></div></article></div>
     </section>
   </main>
   <div data-site-footer></div>
   <script src="../js/common.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="../js/everyday-helpers.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate a percentage of a number?","acceptedAnswer":{"@type":"Answer","text":"Choose What is X% of Y?, enter a percentage and a number, and read the result. The calculation updates as you type."}},{"@type":"Question","name":"How do I find a sale price after a discount?","acceptedAnswer":{"@type":"Answer","text":"Choose Original price minus discount, enter the price and a discount from 0 to 100%, and see the final price and amount saved."}},{"@type":"Question","name":"How are words and characters counted?","acceptedAnswer":{"@type":"Answer","text":"Words are separated by whitespace. Character totals include spaces, while the separate no-spaces count excludes whitespace. Counts update as you type."}},{"@type":"Question","name":"How is estimated reading time calculated?","acceptedAnswer":{"@type":"Answer","text":"The counter estimates reading time using an average pace of 200 words per minute. Actual reading speed varies by person and text."}},{"@type":"Question","name":"Is anything I calculate or type uploaded or saved?","acceptedAnswer":{"@type":"Answer","text":"No. Percentage calculations and text processing run locally in your browser. PixelPrep does not upload your entered values or text to a server."}}]}</script>
 </body>
 </html>

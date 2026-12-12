@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="Calculate exact age or date intervals from Date of Birth in years, months, weeks, and days, with total time lived and a next birthday countdown. Free and private.">
+  <title>Age Calculator — Exact Years, Months, Weeks &amp; Days | PixelPrep</title>
+  <link rel="canonical" href="https://pixelprep.tech/tools/age-calculator.html">
+  <meta property="og:title" content="Age Calculator — Exact Years, Months, Weeks &amp; Days | PixelPrep">
+  <meta property="og:description" content="Calculate exact age or date intervals from Date of Birth, see total time lived, and check the next birthday countdown privately in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pixelprep.tech/tools/age-calculator.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"PixelPrep Age Calculator","url":"https://pixelprep.tech/tools/age-calculator.html","description":"Calculate exact calendar age and date intervals in years, months, weeks, and days, with total months, weeks, hours, and a next birthday countdown locally in your browser.","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pixelprep.tech/"},{"@type":"ListItem","position":2,"name":"Everyday Helpers","item":"https://pixelprep.tech/tools/everyday-helpers.html"},{"@type":"ListItem","position":3,"name":"Age Calculator","item":"https://pixelprep.tech/tools/age-calculator.html"}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div data-site-header></div>
+  <main>
+    <nav class="shell breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span aria-hidden="true">/</span><a href="/tools/everyday-helpers.html">Everyday Helpers</a></li><li><span aria-hidden="true">/</span><span aria-current="page">Age Calculator</span></li></ol></nav>
+    <section class="shell workspace-section helper-tools-section tool-page-section" id="age-calculator" aria-labelledby="age-title">
+      <div class="workspace-heading">
+        <div><div class="live-label"><span></span> FREE ONLINE AGE CALCULATOR</div><h1 class="workspace-title" id="age-title">Age Calculator</h1><p>Find your exact age on any date, plus a countdown to your next birthday.</p></div>
+        <div class="helper-privacy-badge"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8.5V6a3 3 0 0 1 6 0v2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="12.5" r="1" fill="currentColor"/></svg>100% Private: Runs locally in your browser</div>
+      </div>
+      <div class="workspace-card helper-workspace-card">
+        <section class="helper-panel" aria-labelledby="age-panel-title">
+          <div class="helper-panel-heading"><div><h2 id="age-panel-title">Calculate your calendar age</h2><p>Choose your birth date and an optional date to calculate age as of.</p></div><span class="helper-chip">CALENDAR-ACCURATE</span></div>
+          <div class="helper-date-fields">
+            <label class="helper-field" for="age-birth-date"><span>Date of birth</span><input id="age-birth-date" type="date" autocomplete="bday" required></label>
+            <label class="helper-field" for="age-as-of-date"><span>Age as of date <small>Defaults to today</small></span><input id="age-as-of-date" type="date" required></label>
+          </div>
+          <p class="helper-status" id="age-status" role="status" aria-live="polite">Enter your date of birth to calculate your age.</p>
+          <div class="age-result-grid" aria-live="polite">
+            <div class="age-result-card age-result-featured"><span>YOUR AGE</span><strong><b id="age-years">—</b><small>years</small><b id="age-months">—</b><small>months</small><b id="age-days">—</b><small>days</small></strong></div>
+            <div class="age-result-card"><span>TOTAL DAYS LIVED</span><strong id="age-total-days">—</strong><small>days</small></div>
+            <div class="age-result-card"><span>DAYS UNTIL NEXT BIRTHDAY</span><strong id="age-next-birthday-days">—</strong><small id="age-next-birthday-date">Add your birth date</small></div>
+            <div class="age-result-card"><span>TOTAL MONTHS</span><strong id="age-total-months">—</strong><small>completed calendar months</small></div>
+            <div class="age-result-card"><span>TOTAL WEEKS</span><strong id="age-total-weeks">—</strong><small>complete weeks</small></div>
+            <div class="age-result-card"><span>TOTAL HOURS LIVED</span><strong id="age-total-hours">—</strong><small>24-hour days</small></div>
+          </div>
+          <div class="helper-workspace-bottom"><span><i></i>Calculations happen on this device</span><span>Your dates stay private</span><span>No account required</span></div>
+        </section>
+      </div>
+    </section>
+    <div class="shell ad-shell" aria-label="Advertisement space"><div class="ad-placeholder"><span>ADVERTISEMENT</span></div></div>
+    <section class="shell how-section helper-how-section" id="how-to">
+      <div class="how-intro"><p class="section-kicker">A CLEAR DATE, A QUICK ANSWER</p><h2>How to Use the Age Calculator</h2><p>Get a calendar-based age result in a few simple steps.</p></div>
+      <div class="how-steps">
+        <article class="how-step"><span class="how-step-number">01</span><div><h3>Enter your date of birth</h3><p>Choose your birth date in the date field. The calculator checks the date and does not accept a date in the future.</p></div></article>
+        <article class="how-step"><span class="how-step-number">02</span><div><h3>Choose the age-as-of date</h3><p>Today is selected by default. Change it to a past or future reference date when a form, eligibility notice, or personal calculation requires a specific cutoff.</p></div></article>
+        <article class="how-step"><span class="how-step-number">03</span><div><h3>Read your age and time lived</h3><p>Review years, months, days, total months, complete weeks, calendar days, and estimated 24-hour days lived, along with the next birthday countdown.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Private by design</strong> — Dates are evaluated locally in your browser. PixelPrep does not send your date of birth to a calculation server.</p></div>
+    </section>
+    <section class="shell how-section helper-guidance-section" id="age-guide">
+      <div class="how-intro"><p class="section-kicker">AGE CALCULATION GUIDE</p><h2>How age and date intervals are calculated</h2><p>A clear guide to calendar age, month-end dates, and the additional totals shown by the calculator.</p></div>
+      <div class="why-grid">
+        <article class="why-card"><div><h3>Standard chronological age</h3><p>In the commonly used international chronological system, a person’s age increases on each birthday. The first birthday marks one completed year since birth; the number of days in the current year does not change that birthday rule. To express an interval as years, months, and days, compare the complete start and end dates: count whole calendar years first, then whole calendar months after the last anniversary, and finally the remaining days. This is more informative than subtracting birth years alone, which can be off by one before the birthday arrives. PixelPrep uses this birthday-based approach for the age breakdown.</p></div></article>
+        <article class="why-card"><div><h3>Traditional systems can count differently</h3><p>Age conventions are not identical everywhere or across history. Some traditional East Asian age-counting practices have treated a newborn as one and added a year at a shared new-year boundary, rather than waiting for each individual birthday. Practices vary by place and period, and civil documents generally rely on a stated date of birth. This calculator does not convert between cultural conventions: it shows elapsed calendar age from the Date of Birth you enter. When a form names a particular rule, use that authority’s definition instead of assuming every system means the same thing.</p></div></article>
+        <article class="why-card"><div><h3>Why month-end dates need care</h3><p>Calendar months have unequal lengths, so a month is not a fixed number of days. For example, February 28 to March 31 can be described as one calendar month and three remaining days under a month-anniversary method, while the exact elapsed duration is 31 days. PixelPrep anchors completed months to the matching day number and clamps an unavailable day to the last valid day of that month. Its total-day figure separately counts every calendar day between the dates, including leap days.</p></div></article>
+        <article class="why-card"><div><h3>Check eligibility dates in India</h3><p>The Age as of Date field can help you review age on a specified cutoff date for Indian government recruitment and entrance processes, including SSC, UPSC, Banking, and Railway examinations. It can also support school-admission planning and routine official forms where a notice asks for age on a particular date. Enter the exact Date of Birth from your records, then set the cutoff shown in the current notification. Eligibility rules may include category-based relaxations, minimum or maximum ages, or special rounding conventions. This calculator only performs date arithmetic; always confirm the result against the official notice or institution.</p></div></article>
+        <article class="why-card"><div><h3>What the additional totals mean</h3><p>Total months counts completed calendar months, including the completed years expressed as twelve months each. Total weeks is the number of complete seven-day periods in the elapsed day count. Total hours is calculated as 24 hours for each complete calendar day, because the tool accepts dates rather than birth times. These figures are useful for curiosity and planning, but they are not exact hours lived when a time of birth is unknown or when time-zone changes matter. The selected dates and calculations stay in your browser, and PixelPrep does not store a calculation history.</p></div></article>
+      </div>
+      <div class="help-note"><span>✦</span><p><strong>Important:</strong> age rules and month-end conventions can differ between authorities. Treat these results as a calendar reference and follow the current instructions for legal, exam, school, or benefits decisions.</p></div>
+    </section>
+    <section class="shell faq-section helper-faq-section" id="faq">
+      <div class="faq-heading"><p class="section-kicker">AGE CALCULATOR FAQ</p><h2>Questions about calculating age</h2><p>Learn how dates, birthdays, and privacy work in this calculator.</p></div>
+      <div class="faq-list">
+        <details><summary>How do I calculate my exact age and time lived?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Enter your Date of Birth and choose an Age as of Date. The calculator shows calendar years, months, days, total months, complete weeks, total days, 24-hour-day hours, and the next birthday countdown.</p></details>
+        <details><summary>Can I calculate age on a past or future date?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Yes. Change the Age as of date to the reference date you need. The selected date must be on or after your birth date.</p></details>
+        <details><summary>How are month-end dates and leap years handled?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Completed months follow calendar anniversaries. If the matching date does not exist in a month, the calculation uses that month's last valid day; total days are counted separately and include leap days.</p></details>
+        <details><summary>Are my birth date and results uploaded or stored?<span class="faq-plus" aria-hidden="true">+</span></summary><p>No. The calculation runs in your browser. PixelPrep does not upload the dates or keep a calculation history on its server.</p></details>
+        <details><summary>Can I use the Age as of Date for Indian exam eligibility?<span class="faq-plus" aria-hidden="true">+</span></summary><p>It can help you check a date used by an SSC, UPSC, Banking, Railway, school-admission, or other official process. Confirm all eligibility rules and relaxations in the current official notice; this calculator is not an eligibility decision.</p></details>
+        <details><summary>What do total months, weeks, and hours mean?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Total months are completed calendar months, weeks are complete seven-day periods, and hours use 24 hours per full calendar day. Hours are an estimate because the calculator does not use a time of birth.</p></details>
+      </div>
+    </section>
+    <section class="shell how-section explore-tools-section" id="explore-tools">
+      <div class="how-intro"><p class="section-kicker">MORE FREE UTILITIES</p><h2>Explore More Free Tools</h2><p>Continue with other private browser tools from PixelPrep.</p></div>
+      <div class="why-grid"><article class="why-card"><div><h3><a href="qr-code-generator.html">QR Code Generator</a></h3><p>Create and download a scannable QR code.</p></div></article><article class="why-card"><div><h3><a href="everyday-helpers.html">Everyday Helpers</a></h3><p>Calculate percentages, discounts, and text counts.</p></div></article><article class="why-card"><div><h3><a href="photo-resizer.html">Photo Resizer</a></h3><p>Resize photos and signatures to a selected KB limit.</p></div></article><article class="why-card"><div><h3><a href="invoice-generator.html">Invoice Generator</a></h3><p>Create invoices with tax, discounts, and a clean PDF.</p></div></article></div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="../js/common.js"></script>
+  <script src="../js/age-calculator.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my exact age and time lived?","acceptedAnswer":{"@type":"Answer","text":"Enter your Date of Birth and choose an Age as of Date. The calculator shows calendar years, months, days, total months, complete weeks, total days, 24-hour-day hours, and the next birthday countdown."}},{"@type":"Question","name":"Can I calculate age on a past or future date?","acceptedAnswer":{"@type":"Answer","text":"Yes. Change the Age as of date to the reference date you need. The selected date must be on or after your birth date."}},{"@type":"Question","name":"How are month-end dates and leap years handled?","acceptedAnswer":{"@type":"Answer","text":"Completed months follow calendar anniversaries. If the matching date does not exist in a month, the calculation uses that month's last valid day; total days are counted separately and include leap days."}},{"@type":"Question","name":"Are my birth date and results uploaded or stored?","acceptedAnswer":{"@type":"Answer","text":"No. The calculation runs in your browser. PixelPrep does not upload the dates or keep a calculation history on its server."}},{"@type":"Question","name":"Can I use the Age as of Date for Indian exam eligibility?","acceptedAnswer":{"@type":"Answer","text":"It can help you check a date used by an SSC, UPSC, Banking, Railway, school-admission, or other official process. Confirm all eligibility rules and relaxations in the current official notice; this calculator is not an eligibility decision."}},{"@type":"Question","name":"What do total months, weeks, and hours mean?","acceptedAnswer":{"@type":"Answer","text":"Total months are completed calendar months, weeks are complete seven-day periods, and hours use 24 hours per full calendar day. Hours are an estimate because the calculator does not use a time of birth."}}]}</script>
+</body>
+</html>

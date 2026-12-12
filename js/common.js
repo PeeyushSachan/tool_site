@@ -3,12 +3,15 @@
   const isNestedPage = /\/(tools|pages)\//.test(path);
   const base = isNestedPage ? '../' : './';
   const homeUrl = `${base}index.html`;
-  const normalizedPath = decodeURI(path).replace(/\/+$/, '') || '/';
+  const normalizedPath = (decodeURI(path).replace(/\/+$/, '') || '/').toLowerCase();
   const tools = [
     { label: 'Photo Resizer', href: 'tools/photo-resizer.html' },
     { label: 'PDF Toolkit', href: 'tools/pdf-toolkit.html' },
     { label: 'Image Tools', href: 'tools/image-tools.html' },
-    { label: 'Everyday Helpers', href: 'tools/everyday-helpers.html' },
+    { label: 'Age Calculator', href: 'tools/age-calculator.html' },
+    { label: 'QR Code Generator', href: 'tools/qr-code-generator.html' },
+    { label: 'Percentage & Word Tools', href: 'tools/everyday-helpers.html' },
+    { label: 'Invoice Generator', href: 'tools/invoice-generator.html' },
   ];
   const legalPages = [
     { label: 'About', href: 'pages/about.html' },
@@ -22,10 +25,18 @@
   const currentPage = normalizedPath === '/' || normalizedPath.endsWith('/index.html')
     ? 'home'
     : tools.find((item) => normalizedPath.endsWith(`/${item.href}`))?.href;
+  const helperItems = tools.filter((item) => [
+    'tools/age-calculator.html',
+    'tools/qr-code-generator.html',
+    'tools/everyday-helpers.html',
+  ].includes(item.href));
   const navigationItems = [
     { label: 'Home', href: 'index.html', key: 'home' },
-    ...tools.map((item) => ({ ...item, key: item.href })),
+    ...tools.filter((item) => ['tools/photo-resizer.html', 'tools/pdf-toolkit.html', 'tools/image-tools.html'].includes(item.href)),
+    { label: 'Everyday Helpers', key: 'everyday-helpers', children: helperItems },
+    ...tools.filter((item) => item.href === 'tools/invoice-generator.html'),
   ];
+  const helperPageIsActive = helperItems.some((item) => normalizedPath.endsWith(`/${item.href}`));
   const header = document.querySelector('[data-site-header]');
   const footer = document.querySelector('[data-site-footer]');
 
@@ -38,7 +49,19 @@
           </a>
           <nav class="header-nav" id="primary-navigation" aria-label="Main navigation">
             ${navigationItems.map((item) => {
-              const active = item.key === currentPage;
+              if (item.children) {
+                const active = helperPageIsActive;
+                return `<div class="nav-dropdown${active ? ' is-active' : ''}" data-nav-dropdown>
+                  <button class="header-tool-link nav-dropdown-toggle${active ? ' is-active' : ''}" type="button" aria-expanded="false" aria-controls="everyday-helper-submenu" data-nav-dropdown-toggle>${item.label}<span class="nav-chevron" aria-hidden="true">▾</span></button>
+                  <div class="nav-submenu" id="everyday-helper-submenu" data-nav-submenu>
+                    ${item.children.map((child) => {
+                      const childActive = child.href === currentPage;
+                      return `<a class="nav-submenu-link${childActive ? ' is-active' : ''}" href="${base}${child.href}"${childActive ? ' aria-current="page"' : ''}>${child.label}</a>`;
+                    }).join('')}
+                  </div>
+                </div>`;
+              }
+              const active = item.key ? item.key === currentPage : item.href === currentPage;
               const href = item.key === 'home' ? homeUrl : `${base}${item.href}`;
               return `<a class="header-tool-link${active ? ' is-active' : ''}" href="${href}"${active ? ' aria-current="page"' : ''}>${item.label}</a>`;
             }).join('')}
@@ -51,12 +74,34 @@
 
     const menuButton = header.querySelector('.menu-toggle');
     const navigation = header.querySelector('.header-nav');
+    const dropdown = header.querySelector('[data-nav-dropdown]');
+    const dropdownButton = header.querySelector('[data-nav-dropdown-toggle]');
+    const setDropdownOpen = (open) => {
+      if (!dropdown || !dropdownButton) return;
+      dropdown.classList.toggle('is-open', open);
+      dropdownButton.setAttribute('aria-expanded', String(open));
+      const submenu = dropdown.querySelector('[data-nav-submenu]');
+      if (window.matchMedia('(max-width: 700px)').matches) {
+        submenu.style.maxHeight = open ? `${submenu.scrollHeight}px` : '0px';
+        submenu.style.visibility = open ? 'visible' : 'hidden';
+      } else {
+        submenu.style.removeProperty('max-height');
+        submenu.style.removeProperty('visibility');
+      }
+    };
     const closeMenu = () => {
       menuButton.setAttribute('aria-expanded', 'false');
       menuButton.setAttribute('aria-label', 'Open navigation menu');
       navigation.classList.remove('is-open');
       document.body.classList.remove('menu-open');
+      setDropdownOpen(false);
     };
+    dropdownButton?.addEventListener('click', () => {
+      setDropdownOpen(dropdownButton.getAttribute('aria-expanded') !== 'true');
+    });
+    window.addEventListener('resize', () => {
+      if (dropdownButton) setDropdownOpen(dropdownButton.getAttribute('aria-expanded') === 'true');
+    });
     menuButton.addEventListener('click', () => {
       const open = menuButton.getAttribute('aria-expanded') !== 'true';
       menuButton.setAttribute('aria-expanded', String(open));
@@ -68,7 +113,10 @@
       if (event.target.closest('a')) closeMenu();
     });
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') closeMenu();
+      if (event.key === 'Escape') {
+        setDropdownOpen(false);
+        closeMenu();
+      }
     });
     document.addEventListener('click', (event) => {
       if (!header.contains(event.target)) closeMenu();
@@ -86,7 +134,7 @@
             <p>Little tools for your next big step. Simple utilities, made with your privacy in mind.</p>
             <span class="footer-privacy"><i></i>100% Browser-Based &amp; Free</span>
           </div>
-          <div class="footer-column"><h2>Our tools</h2>${linkList(tools, 'footer-link')}</div>
+          <div class="footer-column"><h2>Our tools</h2>${linkList(tools.map((item) => item.href === 'tools/everyday-helpers.html' ? { ...item, label: 'Everyday Helpers' } : item), 'footer-link')}</div>
           <div class="footer-column"><h2>About &amp; policies</h2>${linkList(legalPages, 'footer-link')}</div>
         </div>
         <div class="footer-bottom"><div class="shell footer-bottom-inner"><span>© ${new Date().getFullYear()} PixelPrep. All rights reserved.</span><span>Made for useful little moments.</span></div></div>
